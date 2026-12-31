@@ -1,0 +1,12 @@
+Unix is a family of multitasking, multiuser computer operating systems.
+The first version of Unix was developed at Bell Labs in the late 1960s.
+Ken Thompson and Dennis Ritchie wrote the system, and the C language
+was created to rewrite the Unix kernel.
+
+The Unix philosophy says that a program should do one thing and do it well.
+Small tools like wc, grep and sort can be combined with pipes, and the
+output of one program becomes the input of another.
+
+Today the ideas of Unix live on in Linux, macOS and the BSD systems.
+Learning the C language and the Unix tools is still useful for every
+systems programmer, and the textstat tool is a small example of that idea.
